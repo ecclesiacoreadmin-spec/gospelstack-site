@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gospelstack: church management software</title>
+<meta name="description" content="Gospelstack makes EcclesiaCore, church management software for people, giving, groups, events, worship planning, presentation and livestreams.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f3a5f'/%3E%3Cpath d='M29 14h6v12h12v6H35v18h-6V32H17v-6h12z' fill='%23e8c36a'/%3E%3C/svg%3E">
+<style>
+  :root { --navy:#1f3a5f; --gold:#c9a24a; --ink:#1b2430; --muted:#5b6675; --bg:#fbfaf7; --card:#ffffff; --line:#e6e2d8; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Inter, sans-serif; color:var(--ink); background:var(--bg); line-height:1.55; }
+  a { color: var(--navy); }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+  header { display:flex; align-items:center; justify-content:space-between; padding:20px 0; }
+  .brand { display:flex; align-items:center; gap:10px; font-weight:700; font-size:20px; color:var(--navy); text-decoration:none; }
+  .brand svg { width:32px; height:32px; }
+  nav a { margin-left:20px; text-decoration:none; color:var(--muted); font-weight:500; }
+  nav a.btn { color:#fff; background:var(--navy); padding:9px 16px; border-radius:8px; }
+  .hero { padding: 64px 0 56px; display:grid; gap:24px; }
+  .hero h1 { font-size: clamp(34px, 5vw, 54px); line-height:1.1; margin:0; color:var(--navy); letter-spacing:-0.02em; }
+  .hero p { font-size: 19px; color: var(--muted); max-width: 640px; margin:0; }
+  .cta { display:flex; gap:12px; flex-wrap:wrap; margin-top:8px; }
+  .cta a { padding:12px 20px; border-radius:10px; font-weight:600; text-decoration:none; }
+  .cta .primary { background:var(--navy); color:#fff; }
+  .cta .ghost { border:1px solid var(--line); background:var(--card); }
+  .grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap:16px; padding-bottom:56px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:20px; }
+  .card h3 { margin:0 0 6px; font-size:17px; color:var(--navy); }
+  .card p { margin:0; color:var(--muted); font-size:15px; }
+  .band { background:var(--navy); color:#fff; padding:44px 0; }
+  .band h2 { margin:0 0 8px; font-size:26px; }
+  .band p { margin:0; opacity:.9; max-width:720px; }
+  .band a { color: var(--gold); }
+  footer { padding:28px 0 40px; color:var(--muted); font-size:14px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; }
+  footer a { color:var(--muted); margin-right:16px; }
+  .tag { display:inline-block; font-size:13px; font-weight:600; color:var(--gold); text-transform:uppercase; letter-spacing:.08em; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="/" aria-label="Gospelstack home">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1f3a5f"/><path d="M29 14h6v12h12v6H35v18h-6V32H17v-6h12z" fill="#e8c36a"/></svg>
+      Gospelstack
+    </a>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="mailto:support@gospelstack.com">Contact</a>
+      <a class="btn" href="https://app.gospelstack.com">Sign in</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <span class="tag">EcclesiaCore by Gospelstack</span>
+    <h1>One place to run your church.</h1>
+    <p>EcclesiaCore brings people, giving, groups, events, worship planning, Sunday presentation and livestreams together. Your team spends less time on admin and more time with people.</p>
+    <div class="cta">
+      <a class="primary" href="mailto:support@gospelstack.com?subject=EcclesiaCore%20early%20access">Request early access</a>
+      <a class="ghost" href="https://app.gospelstack.com">Sign in to your church</a>
+    </div>
+  </section>
+
+  <section id="features" class="grid" aria-label="Features">
+    <div class="card"><h3>People &amp; newcomers</h3><p>Members, households, connection cards and a newcomer journey that never lets a visitor slip through.</p></div>
+    <div class="card"><h3>Giving</h3><p>Online giving for each church, with funds, campaigns and receipts.</p></div>
+    <div class="card"><h3>Groups &amp; volunteers</h3><p>Small groups, teams and fair volunteer scheduling with reminders.</p></div>
+    <div class="card"><h3>Events &amp; check-in</h3><p>Registrations, rooms, kids check-in with security codes and ratios.</p></div>
+    <div class="card"><h3>Worship &amp; Presenter</h3><p>Plan services and present lyrics, scripture and media on every screen, synced live.</p></div>
+    <div class="card"><h3>Sermons &amp; livestreams</h3><p>Import sermons from YouTube, go live and publish to your website and app.</p></div>
+  </section>
+</div>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Built for churches, with privacy in mind</h2>
+    <p>Each church's data is kept separate. Churches send their own messages to their members. We only send account email such as invitations and password resets. Questions? Write to <a href="mailto:support@gospelstack.com">support@gospelstack.com</a>.</p>
+  </div>
+</section>
+
+<div class="wrap">
+  <footer>
+    <div>
+      <a href="https://app.gospelstack.com/privacy">Privacy</a>
+      <a href="https://app.gospelstack.com/terms">Terms</a>
+      <a href="mailto:support@gospelstack.com">Support</a>
+      <a href="mailto:privacy@gospelstack.com">Privacy requests</a>
+    </div>
+    <div>&copy; 2026 Gospelstack LLC, Maryland, USA</div>
+  </footer>
+</div>
+</body>
+</html>
